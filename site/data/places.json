@@ -185,7 +185,7 @@
 "hands_on_pct":42.8,
 "median_income_2020":42400.0,
 "people_25_44":42160.0,
-"rent_1bed":1278.0,
+"rent_1bed":1374.0,
 "rent_grade":"very good",
 "rent_source":"Abbotsford",
 "rural":{
@@ -350,11 +350,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -373,11 +373,11 @@ null
 "home_value":1000000.0,
 "median_age":39.2,
 "old_housing":29.0,
-"rent":1623.0,
+"rent":1647.0,
 "repairs":22.4,
 "rural_house":831000,
 "rural_land":309000,
-"vacancy":3.1,
+"vacancy":4.3,
 "women_ratio":98.6
 }
 },
@@ -396,7 +396,7 @@ null
 "hands_on_pct":24.7,
 "median_income_2020":48000.0,
 "people_25_44":79605.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -510,11 +510,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -533,11 +533,11 @@ null
 "home_value":1700000.0,
 "median_age":40.4,
 "old_housing":35.5,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":25.7,
 "rural_house":978000,
 "rural_land":753000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":98.5
 }
 },
@@ -556,7 +556,7 @@ null
 "hands_on_pct":37.4,
 "median_income_2020":44400.0,
 "people_25_44":8100.0,
-"rent_1bed":1282.0,
+"rent_1bed":1260.0,
 "rent_grade":"excellent",
 "rent_source":"Campbell River",
 "rural":{
@@ -714,11 +714,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -737,11 +737,11 @@ null
 "home_value":600000.0,
 "median_age":48.0,
 "old_housing":40.0,
-"rent":1656.0,
+"rent":1544.0,
 "repairs":28.8,
 "rural_house":881000,
 "rural_land":421000,
-"vacancy":2.0,
+"vacancy":3.1,
 "women_ratio":102.0
 }
 },
@@ -760,8 +760,8 @@ null
 "hands_on_pct":39.8,
 "median_income_2020":49200.0,
 "people_25_44":2075.0,
-"rent_1bed":904.0,
-"rent_grade":"good",
+"rent_1bed":759.0,
+"rent_grade":"very good",
 "rent_source":"Trail area",
 "rural":{
 "areas":[
@@ -955,11 +955,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -978,11 +978,11 @@ null
 "home_value":424000.0,
 "median_age":45.6,
 "old_housing":64.6,
-"rent":1079.0,
+"rent":1001.0,
 "repairs":34.4,
 "rural_house":565000,
 "rural_land":73600,
-"vacancy":1.7,
+"vacancy":0.0,
 "women_ratio":101.4
 }
 },
@@ -1001,8 +1001,8 @@ null
 "hands_on_pct":39.3,
 "median_income_2020":44400.0,
 "people_25_44":23660.0,
-"rent_1bed":1222.0,
-"rent_grade":"excellent",
+"rent_1bed":1251.0,
+"rent_grade":"very good",
 "rent_source":"Chilliwack",
 "rural":{
 "areas":[
@@ -1162,11 +1162,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -1185,11 +1185,11 @@ null
 "home_value":850000.0,
 "median_age":40.4,
 "old_housing":33.8,
-"rent":1523.0,
+"rent":1544.0,
 "repairs":24.7,
 "rural_house":789000,
 "rural_land":252000,
-"vacancy":3.0,
+"vacancy":2.3,
 "women_ratio":102.2
 }
 },
@@ -1208,7 +1208,7 @@ null
 "hands_on_pct":28.3,
 "median_income_2020":53200.0,
 "people_25_44":5150.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria CMA",
 "rural":{
@@ -1355,11 +1355,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -1378,11 +1378,11 @@ null
 "home_value":830000.0,
 "median_age":42.4,
 "old_housing":42.1,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":26.3,
 "rural_house":921000,
 "rural_land":315000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":100.3
 }
 },
@@ -1401,7 +1401,7 @@ null
 "hands_on_pct":25.5,
 "median_income_2020":49600.0,
 "people_25_44":41045.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -1492,11 +1492,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -1515,11 +1515,11 @@ null
 "home_value":1400000.0,
 "median_age":41.6,
 "old_housing":29.6,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":25.0,
 "rural_house":561000,
 "rural_land":270000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":102.4
 }
 },
@@ -1538,7 +1538,7 @@ null
 "hands_on_pct":32.0,
 "median_income_2020":38800.0,
 "people_25_44":6575.0,
-"rent_1bed":1459.0,
+"rent_1bed":1528.0,
 "rent_grade":"excellent",
 "rent_source":"Courtenay",
 "rural":{
@@ -1740,11 +1740,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -1763,11 +1763,11 @@ null
 "home_value":650000.0,
 "median_age":48.8,
 "old_housing":30.1,
-"rent":1691.0,
+"rent":1733.0,
 "repairs":25.7,
 "rural_house":921000,
 "rural_land":474000,
-"vacancy":3.1,
+"vacancy":1.3,
 "women_ratio":105.5
 }
 },
@@ -1786,8 +1786,8 @@ null
 "hands_on_pct":37.7,
 "median_income_2020":44800.0,
 "people_25_44":4980.0,
-"rent_1bed":1052.0,
-"rent_grade":"excellent",
+"rent_1bed":1103.0,
+"rent_grade":"very good",
 "rent_source":"Cranbrook",
 "rural":{
 "areas":[
@@ -1908,11 +1908,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -1931,11 +1931,11 @@ null
 "home_value":400000.0,
 "median_age":45.2,
 "old_housing":56.3,
-"rent":1472.0,
+"rent":1495.0,
 "repairs":30.4,
 "rural_house":639000,
 "rural_land":182000,
-"vacancy":1.4,
+"vacancy":1.9,
 "women_ratio":98.4
 }
 },
@@ -1954,7 +1954,7 @@ null
 "hands_on_pct":40.0,
 "median_income_2020":48800.0,
 "people_25_44":3825.0,
-"rent_1bed":959.0,
+"rent_1bed":970.0,
 "rent_grade":"excellent",
 "rent_source":"Dawson Creek",
 "rural":{
@@ -2082,11 +2082,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -2105,11 +2105,11 @@ null
 "home_value":300000.0,
 "median_age":35.6,
 "old_housing":58.7,
-"rent":1202.0,
+"rent":1233.0,
 "repairs":36.9,
 "rural_house":317000,
 "rural_land":77200,
-"vacancy":0.7,
+"vacancy":3.2,
 "women_ratio":96.6
 }
 },
@@ -2128,7 +2128,7 @@ null
 "hands_on_pct":34.6,
 "median_income_2020":48000.0,
 "people_25_44":24945.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -2176,9 +2176,9 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -2197,9 +2197,9 @@ null
 "home_value":1200000.0,
 "median_age":44.0,
 "old_housing":53.6,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":26.3,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":101.6
 }
 },
@@ -2218,7 +2218,7 @@ null
 "hands_on_pct":37.5,
 "median_income_2020":57600.0,
 "people_25_44":7745.0,
-"rent_1bed":917.0,
+"rent_1bed":949.0,
 "rent_grade":"excellent",
 "rent_source":"Fort St. John",
 "rural":{
@@ -2346,11 +2346,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -2369,11 +2369,11 @@ null
 "home_value":376000.0,
 "median_age":32.4,
 "old_housing":42.1,
-"rent":1196.0,
+"rent":1225.0,
 "repairs":35.5,
 "rural_house":369000,
 "rural_land":95800,
-"vacancy":2.4,
+"vacancy":2.6,
 "women_ratio":91.7
 }
 },
@@ -2392,7 +2392,7 @@ null
 "hands_on_pct":36.9,
 "median_income_2020":48000.0,
 "people_25_44":26645.0,
-"rent_1bed":1345.0,
+"rent_1bed":1333.0,
 "rent_grade":"excellent",
 "rent_source":"Kamloops",
 "rural":{
@@ -2617,11 +2617,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -2640,11 +2640,11 @@ null
 "home_value":600000.0,
 "median_age":41.6,
 "old_housing":50.8,
-"rent":1673.0,
+"rent":1732.0,
 "repairs":28.8,
 "rural_house":631000,
 "rural_land":157000,
-"vacancy":1.2,
+"vacancy":2.3,
 "women_ratio":96.7
 }
 },
@@ -2663,7 +2663,7 @@ null
 "hands_on_pct":33.1,
 "median_income_2020":42800.0,
 "people_25_44":39460.0,
-"rent_1bed":1597.0,
+"rent_1bed":1608.0,
 "rent_grade":"excellent",
 "rent_source":"Kelowna",
 "rural":{
@@ -2834,11 +2834,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -2857,11 +2857,11 @@ null
 "home_value":850000.0,
 "median_age":42.4,
 "old_housing":31.7,
-"rent":2098.0,
+"rent":1979.0,
 "repairs":21.8,
 "rural_house":796000,
 "rural_land":176000,
-"vacancy":6.3,
+"vacancy":7.9,
 "women_ratio":99.1
 }
 },
@@ -2880,8 +2880,8 @@ null
 "hands_on_pct":38.9,
 "median_income_2020":43600.0,
 "people_25_44":2060.0,
-"rent_1bed":1052.0,
-"rent_grade":"excellent",
+"rent_1bed":1103.0,
+"rent_grade":"very good",
 "rent_source":"Cranbrook area",
 "rural":{
 "areas":[
@@ -3006,11 +3006,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -3029,11 +3029,11 @@ null
 "home_value":400000.0,
 "median_age":45.2,
 "old_housing":69.1,
-"rent":1472.0,
+"rent":1495.0,
 "repairs":35.6,
 "rural_house":654000,
 "rural_land":186000,
-"vacancy":1.4,
+"vacancy":1.9,
 "women_ratio":104.6
 }
 },
@@ -3052,7 +3052,7 @@ null
 "hands_on_pct":29.5,
 "median_income_2020":50400.0,
 "people_25_44":15305.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria CMA",
 "rural":{
@@ -3233,11 +3233,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -3256,11 +3256,11 @@ null
 "home_value":800000.0,
 "median_age":38.4,
 "old_housing":19.3,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":19.4,
 "rural_house":910000,
 "rural_land":310000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":102.9
 }
 },
@@ -3279,7 +3279,7 @@ null
 "hands_on_pct":37.2,
 "median_income_2020":48000.0,
 "people_25_44":8785.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -3435,11 +3435,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -3458,11 +3458,11 @@ null
 "home_value":1000000.0,
 "median_age":41.2,
 "old_housing":38.0,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":24.0,
 "rural_house":786000,
 "rural_land":327000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":100.6
 }
 },
@@ -3481,7 +3481,7 @@ null
 "hands_on_pct":35.8,
 "median_income_2020":52400.0,
 "people_25_44":23955.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -3621,11 +3621,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -3644,11 +3644,11 @@ null
 "home_value":1000000.0,
 "median_age":41.2,
 "old_housing":28.6,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":24.9,
 "rural_house":702000,
 "rural_land":286000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":101.4
 }
 },
@@ -3667,7 +3667,7 @@ null
 "hands_on_pct":43.4,
 "median_income_2020":47600.0,
 "people_25_44":11115.0,
-"rent_1bed":1278.0,
+"rent_1bed":1374.0,
 "rent_grade":"very good",
 "rent_source":"Mission",
 "rural":{
@@ -3814,11 +3814,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -3837,11 +3837,11 @@ null
 "home_value":900000.0,
 "median_age":40.0,
 "old_housing":42.3,
-"rent":1623.0,
+"rent":1647.0,
 "repairs":31.3,
 "rural_house":830000,
 "rural_land":309000,
-"vacancy":3.1,
+"vacancy":4.3,
 "women_ratio":95.2
 }
 },
@@ -3860,7 +3860,7 @@ null
 "hands_on_pct":32.8,
 "median_income_2020":42400.0,
 "people_25_44":25405.0,
-"rent_1bed":1527.0,
+"rent_1bed":1563.0,
 "rent_grade":"excellent",
 "rent_source":"Nanaimo",
 "rural":{
@@ -4166,11 +4166,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -4189,11 +4189,11 @@ null
 "home_value":650000.0,
 "median_age":45.2,
 "old_housing":39.1,
-"rent":1895.0,
+"rent":1985.0,
 "repairs":27.5,
 "rural_house":922000,
 "rural_land":343000,
-"vacancy":2.2,
+"vacancy":4.1,
 "women_ratio":101.5
 }
 },
@@ -4212,8 +4212,8 @@ null
 "hands_on_pct":27.9,
 "median_income_2020":38400.0,
 "people_25_44":3385.0,
-"rent_1bed":1159.0,
-"rent_grade":"excellent",
+"rent_1bed":1205.0,
+"rent_grade":"very good",
 "rent_source":"Nelson",
 "rural":{
 "areas":[
@@ -4408,11 +4408,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -4431,11 +4431,11 @@ null
 "home_value":600000.0,
 "median_age":42.4,
 "old_housing":68.7,
-"rent":1359.0,
+"rent":1424.0,
 "repairs":39.6,
 "rural_house":568000,
 "rural_land":69600,
-"vacancy":0.4,
+"vacancy":0.9,
 "women_ratio":102.3
 }
 },
@@ -4454,7 +4454,7 @@ null
 "hands_on_pct":27.8,
 "median_income_2020":51600.0,
 "people_25_44":27340.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -4563,10 +4563,10 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -4585,10 +4585,10 @@ null
 "home_value":1300000.0,
 "median_age":40.4,
 "old_housing":41.0,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":27.4,
 "rural_house":462000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":99.6
 }
 },
@@ -4607,7 +4607,7 @@ null
 "hands_on_pct":22.5,
 "median_income_2020":52800.0,
 "people_25_44":18845.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -4689,11 +4689,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -4712,11 +4712,11 @@ null
 "home_value":1700000.0,
 "median_age":42.0,
 "old_housing":44.1,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":24.8,
 "rural_house":1580000,
 "rural_land":753000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":107.2
 }
 },
@@ -4735,8 +4735,8 @@ null
 "hands_on_pct":32.1,
 "median_income_2020":37200.0,
 "people_25_44":2075.0,
-"rent_1bed":1546.0,
-"rent_grade":"excellent",
+"rent_1bed":1480.0,
+"rent_grade":"very good",
 "rent_source":"Parksville",
 "rural":{
 "areas":[
@@ -5020,11 +5020,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -5043,11 +5043,11 @@ null
 "home_value":604000.0,
 "median_age":62.0,
 "old_housing":29.5,
-"rent":1563.0,
+"rent":1634.0,
 "repairs":18.9,
 "rural_house":934000,
 "rural_land":398000,
-"vacancy":0.9,
+"vacancy":1.8,
 "women_ratio":107.1
 }
 },
@@ -5066,7 +5066,7 @@ null
 "hands_on_pct":35.5,
 "median_income_2020":40000.0,
 "people_25_44":8095.0,
-"rent_1bed":1197.0,
+"rent_1bed":1250.0,
 "rent_grade":"excellent",
 "rent_source":"Penticton",
 "rural":{
@@ -5265,11 +5265,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -5288,11 +5288,11 @@ null
 "home_value":645000.0,
 "median_age":52.0,
 "old_housing":45.5,
-"rent":1511.0,
+"rent":1571.0,
 "repairs":25.7,
 "rural_house":801000,
 "rural_land":170000,
-"vacancy":2.6,
+"vacancy":3.3,
 "women_ratio":104.8
 }
 },
@@ -5311,7 +5311,7 @@ null
 "hands_on_pct":34.5,
 "median_income_2020":54400.0,
 "people_25_44":4900.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -5469,11 +5469,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -5492,11 +5492,11 @@ null
 "home_value":1000000.0,
 "median_age":43.2,
 "old_housing":25.9,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":23.8,
 "rural_house":768000,
 "rural_land":315000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":102.7
 }
 },
@@ -5515,7 +5515,7 @@ null
 "hands_on_pct":40.7,
 "median_income_2020":39600.0,
 "people_25_44":4035.0,
-"rent_1bed":994.0,
+"rent_1bed":1094.0,
 "rent_grade":"excellent",
 "rent_source":"Port Alberni",
 "rural":{
@@ -5725,11 +5725,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -5748,11 +5748,11 @@ null
 "home_value":400000.0,
 "median_age":49.2,
 "old_housing":74.2,
-"rent":1279.0,
+"rent":1348.0,
 "repairs":34.4,
 "rural_house":950000,
 "rural_land":408000,
-"vacancy":2.2,
+"vacancy":4.3,
 "women_ratio":103.3
 }
 },
@@ -5771,7 +5771,7 @@ null
 "hands_on_pct":31.9,
 "median_income_2020":53200.0,
 "people_25_44":17055.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -5880,11 +5880,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -5903,11 +5903,11 @@ null
 "home_value":1110000.0,
 "median_age":41.6,
 "old_housing":32.8,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":25.8,
 "rural_house":561000,
 "rural_land":270000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":100.4
 }
 },
@@ -5926,7 +5926,7 @@ null
 "hands_on_pct":23.1,
 "median_income_2020":61600.0,
 "people_25_44":9090.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -6040,11 +6040,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -6063,11 +6063,11 @@ null
 "home_value":1500000.0,
 "median_age":41.6,
 "old_housing":33.0,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":26.6,
 "rural_house":538000,
 "rural_land":270000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":104.2
 }
 },
@@ -6086,8 +6086,8 @@ null
 "hands_on_pct":38.9,
 "median_income_2020":37600.0,
 "people_25_44":2710.0,
-"rent_1bed":957.0,
-"rent_grade":"excellent",
+"rent_1bed":1125.0,
+"rent_grade":"very good",
 "rent_source":"Powell River",
 "rural":{
 "areas":[
@@ -6196,11 +6196,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -6219,11 +6219,11 @@ null
 "home_value":500000.0,
 "median_age":53.2,
 "old_housing":66.4,
-"rent":1182.0,
+"rent":1259.0,
 "repairs":34.6,
 "rural_house":578000,
 "rural_land":168000,
-"vacancy":4.0,
+"vacancy":1.3,
 "women_ratio":103.6
 }
 },
@@ -6242,7 +6242,7 @@ null
 "hands_on_pct":36.8,
 "median_income_2020":51600.0,
 "people_25_44":21740.0,
-"rent_1bed":1214.0,
+"rent_1bed":1271.0,
 "rent_grade":"excellent",
 "rent_source":"Prince George",
 "rural":{
@@ -6409,11 +6409,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -6432,11 +6432,11 @@ null
 "home_value":400000.0,
 "median_age":38.8,
 "old_housing":61.7,
-"rent":1422.0,
+"rent":1482.0,
 "repairs":34.5,
 "rural_house":430000,
 "rural_land":33400,
-"vacancy":4.3,
+"vacancy":4.8,
 "women_ratio":98.1
 }
 },
@@ -6456,8 +6456,8 @@ null
 "hands_on_pct":43.7,
 "median_income_2020":53600.0,
 "people_25_44":3360.0,
-"rent_1bed":1143.0,
-"rent_grade":"very good",
+"rent_1bed":1150.0,
+"rent_grade":"excellent",
 "rent_source":"Prince Rupert",
 "rural":{
 "ferry_only":[
@@ -6506,9 +6506,9 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -6527,9 +6527,9 @@ null
 "home_value":400000.0,
 "median_age":39.6,
 "old_housing":75.4,
-"rent":1154.0,
+"rent":1276.0,
 "repairs":45.9,
-"vacancy":1.6,
+"vacancy":3.7,
 "women_ratio":93.7
 }
 },
@@ -6548,7 +6548,7 @@ null
 "hands_on_pct":40.4,
 "median_income_2020":45200.0,
 "people_25_44":2250.0,
-"rent_1bed":889.0,
+"rent_1bed":931.0,
 "rent_grade":"excellent",
 "rent_source":"Quesnel",
 "rural":{
@@ -6715,11 +6715,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -6738,11 +6738,11 @@ null
 "home_value":300000.0,
 "median_age":45.6,
 "old_housing":62.3,
-"rent":1226.0,
+"rent":1061.0,
 "repairs":37.4,
 "rural_house":367000,
 "rural_land":70300,
-"vacancy":2.0,
+"vacancy":2.4,
 "women_ratio":100.3
 }
 },
@@ -6765,12 +6765,12 @@ null
 "rent_estimate":true,
 "rent_note":"Local survey (Revelstoke Community Housing Society, 2022): 2-bed median $1,800 incl. utilities. The few 2-beds on listing sites in 2025-26 asked about $2,500.",
 "rent_range":[
-1560,
-1810
+1640,
+1840
 ],
 "rent_range_wide":[
-1300,
-2030
+1330,
+1980
 ],
 "rent_source":"estimate from the 2021 census",
 "rent_why":"No rent survey covers Revelstoke: CMHC doesn't list it.",
@@ -6862,7 +6862,7 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"ESTIMATE: 2021 census renter cost x 1.29 (median CMHC/census ratio in 20 BC towns)",
+"rent":"ESTIMATE: 2021 census renter cost x 1.31 (median CMHC/census ratio in 20 BC towns)",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
@@ -6884,7 +6884,7 @@ null
 "home_value":700000.0,
 "median_age":37.6,
 "old_housing":66.0,
-"rent":1670,
+"rent":1700,
 "repairs":39.8,
 "rural_house":562000,
 "rural_land":21500,
@@ -6906,7 +6906,7 @@ null
 "hands_on_pct":23.4,
 "median_income_2020":43200.0,
 "people_25_44":57345.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -6954,9 +6954,9 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -6975,9 +6975,9 @@ null
 "home_value":1600000.0,
 "median_age":43.6,
 "old_housing":25.9,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":23.2,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":105.9
 }
 },
@@ -6996,7 +6996,7 @@ null
 "hands_on_pct":38.0,
 "median_income_2020":39200.0,
 "people_25_44":3815.0,
-"rent_1bed":1151.0,
+"rent_1bed":1009.0,
 "rent_grade":"excellent",
 "rent_source":"Salmon Arm",
 "rural":{
@@ -7198,11 +7198,10 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -7221,11 +7220,10 @@ null
 "home_value":552000.0,
 "median_age":51.6,
 "old_housing":38.6,
-"rent":1336.0,
+"rent":1323.0,
 "repairs":26.6,
 "rural_house":678000,
 "rural_land":169000,
-"vacancy":0.8,
 "women_ratio":105.8
 }
 },
@@ -7244,7 +7242,7 @@ null
 "hands_on_pct":37.3,
 "median_income_2020":42800.0,
 "people_25_44":162525.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -7359,11 +7357,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -7382,11 +7380,11 @@ null
 "home_value":1300000.0,
 "median_age":38.4,
 "old_housing":19.6,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":20.6,
 "rural_house":590000,
 "rural_land":154000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":100.2
 }
 },
@@ -7405,7 +7403,7 @@ null
 "hands_on_pct":36.3,
 "median_income_2020":51200.0,
 "people_25_44":3405.0,
-"rent_grade":"poor - use with caution",
+"rent_grade":"very good",
 "rent_source":"Terrace",
 "rural":{
 "areas":[
@@ -7495,11 +7493,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -7518,11 +7516,11 @@ null
 "home_value":448000.0,
 "median_age":38.0,
 "old_housing":57.9,
-"rent":1205.0,
+"rent":1263.0,
 "repairs":35.8,
 "rural_house":488000,
 "rural_land":102000,
-"vacancy":1.0,
+"vacancy":0.0,
 "women_ratio":96.5
 }
 },
@@ -7541,8 +7539,8 @@ null
 "hands_on_pct":37.0,
 "median_income_2020":42800.0,
 "people_25_44":1825.0,
-"rent_1bed":904.0,
-"rent_grade":"good",
+"rent_1bed":759.0,
+"rent_grade":"very good",
 "rent_source":"Trail",
 "rural":{
 "areas":[
@@ -7742,11 +7740,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -7765,11 +7763,11 @@ null
 "home_value":312000.0,
 "median_age":49.6,
 "old_housing":87.8,
-"rent":1079.0,
+"rent":1001.0,
 "repairs":36.9,
 "rural_house":548000,
 "rural_land":73800,
-"vacancy":1.7,
+"vacancy":0.0,
 "women_ratio":95.2
 }
 },
@@ -7788,7 +7786,7 @@ null
 "hands_on_pct":21.4,
 "median_income_2020":49600.0,
 "people_25_44":238785.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver",
 "rural":{
@@ -7867,11 +7865,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -7890,11 +7888,11 @@ null
 "home_value":2200000.0,
 "median_age":39.6,
 "old_housing":43.0,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":27.7,
 "rural_house":1580000,
 "rural_land":753000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":102.6
 }
 },
@@ -7913,8 +7911,8 @@ null
 "hands_on_pct":35.5,
 "median_income_2020":41200.0,
 "people_25_44":10135.0,
-"rent_1bed":1234.0,
-"rent_grade":"excellent",
+"rent_1bed":1338.0,
+"rent_grade":"very good",
 "rent_source":"Vernon",
 "rural":{
 "areas":[
@@ -8129,11 +8127,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -8152,11 +8150,11 @@ null
 "home_value":600000.0,
 "median_age":49.2,
 "old_housing":43.4,
-"rent":1607.0,
+"rent":1655.0,
 "repairs":25.6,
 "rural_house":703000,
 "rural_land":206000,
-"vacancy":3.4,
+"vacancy":2.3,
 "women_ratio":100.7
 }
 },
@@ -8175,7 +8173,7 @@ null
 "hands_on_pct":22.8,
 "median_income_2020":46000.0,
 "people_25_44":31240.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria",
 "rural":{
@@ -8325,11 +8323,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -8348,11 +8346,11 @@ null
 "home_value":1000000.0,
 "median_age":42.8,
 "old_housing":63.6,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":28.8,
 "rural_house":923000,
 "rural_land":324000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":103.8
 }
 },
@@ -8371,7 +8369,7 @@ null
 "hands_on_pct":35.4,
 "median_income_2020":48000.0,
 "people_25_44":8875.0,
-"rent_1bed":1597.0,
+"rent_1bed":1608.0,
 "rent_grade":"excellent",
 "rent_source":"Kelowna CMA",
 "rural":{
@@ -8573,11 +8571,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -8596,11 +8594,11 @@ null
 "home_value":800000.0,
 "median_age":44.0,
 "old_housing":26.7,
-"rent":2098.0,
+"rent":1979.0,
 "repairs":24.7,
 "rural_house":839000,
 "rural_land":203000,
-"vacancy":6.3,
+"vacancy":7.9,
 "women_ratio":101.5
 }
 },
@@ -8619,7 +8617,7 @@ null
 "hands_on_pct":27.2,
 "median_income_2020":49600.0,
 "people_25_44":3665.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -8695,10 +8693,10 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -8717,10 +8715,10 @@ null
 "home_value":1510000.0,
 "median_age":58.0,
 "old_housing":39.2,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":22.6,
 "rural_house":860000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":106.7
 }
 },
@@ -8739,7 +8737,7 @@ null
 "hands_on_pct":38.4,
 "median_income_2020":46800.0,
 "people_25_44":2815.0,
-"rent_1bed":1082.0,
+"rent_1bed":1073.0,
 "rent_grade":"excellent",
 "rent_source":"Williams Lake",
 "rural":{
@@ -8882,11 +8880,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -8905,11 +8903,11 @@ null
 "home_value":348000.0,
 "median_age":40.8,
 "old_housing":62.6,
-"rent":1455.0,
+"rent":1401.0,
 "repairs":36.4,
 "rural_house":443000,
 "rural_land":132000,
-"vacancy":0.2,
+"vacancy":1.1,
 "women_ratio":101.0
 }
 },
@@ -8928,7 +8926,7 @@ null
 "hands_on_pct":32.3,
 "median_income_2020":52400.0,
 "people_25_44":3695.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria CMA",
 "rural":{
@@ -9085,11 +9083,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -9108,11 +9106,11 @@ null
 "home_value":950000.0,
 "median_age":49.6,
 "old_housing":46.5,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":24.6,
 "rural_house":929000,
 "rural_land":369000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":104.3
 }
 },
@@ -9131,8 +9129,8 @@ null
 "hands_on_pct":38.4,
 "median_income_2020":49600.0,
 "people_25_44":2110.0,
-"rent_1bed":1234.0,
-"rent_grade":"excellent",
+"rent_1bed":1338.0,
+"rent_grade":"very good",
 "rent_source":"Vernon area",
 "rural":{
 "areas":[
@@ -9330,11 +9328,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -9353,11 +9351,11 @@ null
 "home_value":780000.0,
 "median_age":48.4,
 "old_housing":45.1,
-"rent":1607.0,
+"rent":1655.0,
 "repairs":29.0,
 "rural_house":700000,
 "rural_land":207000,
-"vacancy":3.4,
+"vacancy":2.3,
 "women_ratio":103.0
 }
 },
@@ -9376,7 +9374,7 @@ null
 "hands_on_pct":27.1,
 "median_income_2020":49200.0,
 "people_25_44":5530.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria CMA",
 "rural":{
@@ -9526,11 +9524,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -9549,11 +9547,11 @@ null
 "home_value":900000.0,
 "median_age":43.2,
 "old_housing":70.4,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":34.1,
 "rural_house":924000,
 "rural_land":327000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":91.0
 }
 },
@@ -9576,12 +9574,12 @@ null
 "rent_estimate":true,
 "rent_note":"CMHC last published Kitimat rents in 2011 (2-bed average $691). The few 2-bed listings seen (Zumper, 2024) asked about $1,800 to $2,500.",
 "rent_range":[
-1500,
-1740
+1570,
+1770
 ],
 "rent_range_wide":[
-1250,
-1960
+1280,
+1910
 ],
 "rent_source":"estimate from the 2021 census",
 "rent_why":"No rent survey covers Kitimat: CMHC hasn't listed it since 2011.",
@@ -9673,7 +9671,7 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"ESTIMATE: 2021 census renter cost x 1.29 (median CMHC/census ratio in 20 BC towns)",
+"rent":"ESTIMATE: 2021 census renter cost x 1.31 (median CMHC/census ratio in 20 BC towns)",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
@@ -9695,7 +9693,7 @@ null
 "home_value":400000.0,
 "median_age":42.4,
 "old_housing":77.9,
-"rent":1610,
+"rent":1640,
 "repairs":41.7,
 "rural_house":477000,
 "rural_land":104000,
@@ -9717,7 +9715,7 @@ null
 "hands_on_pct":39.4,
 "median_income_2020":47200.0,
 "people_25_44":4025.0,
-"rent_1bed":1597.0,
+"rent_1bed":1608.0,
 "rent_grade":"excellent",
 "rent_source":"Kelowna CMA",
 "rural":{
@@ -9908,11 +9906,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -9931,11 +9929,11 @@ null
 "home_value":850000.0,
 "median_age":44.0,
 "old_housing":28.3,
-"rent":2098.0,
+"rent":1979.0,
 "repairs":25.1,
 "rural_house":756000,
 "rural_land":199000,
-"vacancy":6.3,
+"vacancy":7.9,
 "women_ratio":99.8
 }
 },
@@ -9954,7 +9952,7 @@ null
 "hands_on_pct":34.3,
 "median_income_2020":52800.0,
 "people_25_44":34450.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -10110,11 +10108,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -10133,11 +10131,11 @@ null
 "home_value":1300000.0,
 "median_age":40.8,
 "old_housing":23.3,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":21.8,
 "rural_house":786000,
 "rural_land":327000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":104.0
 }
 },
@@ -10156,8 +10154,8 @@ null
 "hands_on_pct":37.9,
 "median_income_2020":42800.0,
 "people_25_44":6500.0,
-"rent_1bed":1283.0,
-"rent_grade":"very good",
+"rent_1bed":1299.0,
+"rent_grade":"excellent",
 "rent_source":"Duncan area",
 "rural":{
 "areas":[
@@ -10394,11 +10392,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -10417,11 +10415,11 @@ null
 "home_value":650000.0,
 "median_age":51.2,
 "old_housing":42.6,
-"rent":1624.0,
+"rent":1562.0,
 "repairs":25.9,
 "rural_house":933000,
 "rural_land":320000,
-"vacancy":2.9,
+"vacancy":6.7,
 "women_ratio":103.8
 }
 },
@@ -10440,7 +10438,7 @@ null
 "hands_on_pct":29.9,
 "median_income_2020":53200.0,
 "people_25_44":1930.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria CMA",
 "rural":{
@@ -10601,11 +10599,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -10624,11 +10622,11 @@ null
 "home_value":1200000.0,
 "median_age":56.8,
 "old_housing":42.1,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":26.0,
 "rural_house":940000,
 "rural_land":464000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":107.9
 }
 },
@@ -10647,7 +10645,7 @@ null
 "hands_on_pct":21.9,
 "median_income_2020":58000.0,
 "people_25_44":19640.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -10729,11 +10727,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -10752,11 +10750,11 @@ null
 "home_value":1800000.0,
 "median_age":44.4,
 "old_housing":57.8,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":30.1,
 "rural_house":1580000,
 "rural_land":753000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":107.2
 }
 },
@@ -10775,7 +10773,7 @@ null
 "hands_on_pct":23.4,
 "median_income_2020":57600.0,
 "people_25_44":2640.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria CMA",
 "rural":{
@@ -10928,11 +10926,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -10951,11 +10949,11 @@ null
 "home_value":1500000.0,
 "median_age":54.4,
 "old_housing":83.2,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":27.7,
 "rural_house":925000,
 "rural_land":349000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":113.9
 }
 },
@@ -10974,7 +10972,7 @@ null
 "hands_on_pct":26.9,
 "median_income_2020":48000.0,
 "people_25_44":28915.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria CMA",
 "rural":{
@@ -11121,11 +11119,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -11144,11 +11142,11 @@ null
 "home_value":1000000.0,
 "median_age":44.4,
 "old_housing":56.3,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":28.6,
 "rural_house":920000,
 "rural_land":315000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":99.4
 }
 },
@@ -11171,12 +11169,12 @@ null
 "rent_estimate":true,
 "rent_note":"Sunshine Coast Alliance for Affordable Housing, Sept 2023 (quoted in Vital Signs 2024): 2-bed average $2,234 across the whole coast. Listing sites show only a handful of Sechelt rentals, mostly higher.",
 "rent_range":[
-1620,
-1880
+1700,
+1910
 ],
 "rent_range_wide":[
-1350,
-2110
+1380,
+2060
 ],
 "rent_source":"estimate from the 2021 census",
 "rent_why":"CMHC surveys Sechelt but suppresses its figures every year (too few rental units, or unreliable).",
@@ -11310,7 +11308,7 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"ESTIMATE: 2021 census renter cost x 1.29 (median CMHC/census ratio in 20 BC towns)",
+"rent":"ESTIMATE: 2021 census renter cost x 1.31 (median CMHC/census ratio in 20 BC towns)",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
@@ -11332,7 +11330,7 @@ null
 "home_value":770000.0,
 "median_age":57.6,
 "old_housing":28.2,
-"rent":1740,
+"rent":1770,
 "repairs":23.7,
 "rural_house":1000000,
 "rural_land":347000,
@@ -11354,7 +11352,7 @@ null
 "hands_on_pct":34.8,
 "median_income_2020":46800.0,
 "people_25_44":3805.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria CMA",
 "rural":{
@@ -11522,11 +11520,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -11545,11 +11543,11 @@ null
 "home_value":700000.0,
 "median_age":44.8,
 "old_housing":31.4,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":27.5,
 "rural_house":929000,
 "rural_land":383000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":102.4
 }
 },
@@ -11568,7 +11566,7 @@ null
 "hands_on_pct":32.1,
 "median_income_2020":53600.0,
 "people_25_44":8870.0,
-"rent_1bed":1626.0,
+"rent_1bed":1905.0,
 "rent_grade":"very good",
 "rent_source":"Squamish",
 "rural":{
@@ -11645,11 +11643,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -11668,11 +11666,11 @@ null
 "home_value":1300000.0,
 "median_age":37.6,
 "old_housing":33.9,
-"rent":2179.0,
+"rent":2405.0,
 "repairs":28.0,
 "rural_house":1580000,
 "rural_land":753000,
-"vacancy":0.1,
+"vacancy":2.9,
 "women_ratio":99.2
 }
 },
@@ -11691,8 +11689,8 @@ null
 "hands_on_pct":38.0,
 "median_income_2020":41600.0,
 "people_25_44":2280.0,
-"rent_1bed":1349.0,
-"rent_grade":"excellent",
+"rent_1bed":1346.0,
+"rent_grade":"very good",
 "rent_source":"Summerland",
 "rural":{
 "areas":[
@@ -11889,11 +11887,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -11912,11 +11910,11 @@ null
 "home_value":700000.0,
 "median_age":54.4,
 "old_housing":50.5,
-"rent":1671.0,
+"rent":1717.0,
 "repairs":29.1,
 "rural_house":795000,
 "rural_land":150000,
-"vacancy":3.7,
+"vacancy":2.7,
 "women_ratio":106.3
 }
 },
@@ -11935,7 +11933,7 @@ null
 "hands_on_pct":17.2,
 "median_income_2020":48000.0,
 "people_25_44":7155.0,
-"rent_1bed":1807.0,
+"rent_1bed":1841.0,
 "rent_grade":"excellent",
 "rent_source":"Vancouver CMA",
 "rural":{
@@ -12019,11 +12017,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -12042,11 +12040,11 @@ null
 "home_value":3000000.0,
 "median_age":50.8,
 "old_housing":53.8,
-"rent":2364.0,
+"rent":2421.0,
 "repairs":26.9,
 "rural_house":1580000,
 "rural_land":753000,
-"vacancy":3.7,
+"vacancy":3.6,
 "women_ratio":122.4
 }
 },
@@ -12069,12 +12067,12 @@ null
 "rent_estimate":true,
 "rent_note":"Much of Whistler's rentals are price-restricted staff housing (Whistler Housing Authority), which pulls the census figure down. Open-market 2-beds on listing sites ask roughly $2,300 to $4,400.",
 "rent_range":[
-2140,
-2470
+2240,
+2520
 ],
 "rent_range_wide":[
-1770,
-2780
+1820,
+2720
 ],
 "rent_source":"estimate from the 2021 census",
 "rent_why":"CMHC lists Whistler but suppresses its figures (too few rental units, or unreliable).",
@@ -12168,7 +12166,7 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"ESTIMATE: 2021 census renter cost x 1.29 (median CMHC/census ratio in 20 BC towns)",
+"rent":"ESTIMATE: 2021 census renter cost x 1.31 (median CMHC/census ratio in 20 BC towns)",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
@@ -12190,7 +12188,7 @@ null
 "home_value":2400000.0,
 "median_age":35.6,
 "old_housing":21.2,
-"rent":2290,
+"rent":2330,
 "repairs":29.6,
 "rural_house":881000,
 "rural_land":591000,
@@ -12212,7 +12210,7 @@ null
 "hands_on_pct":30.9,
 "median_income_2020":47200.0,
 "people_25_44":2790.0,
-"rent_1bed":1459.0,
+"rent_1bed":1528.0,
 "rent_grade":"excellent",
 "rent_source":"Courtenay area",
 "rural":{
@@ -12417,11 +12415,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -12440,11 +12438,11 @@ null
 "home_value":695000.0,
 "median_age":52.4,
 "old_housing":39.7,
-"rent":1691.0,
+"rent":1733.0,
 "repairs":25.5,
 "rural_house":904000,
 "rural_land":471000,
-"vacancy":3.1,
+"vacancy":1.3,
 "women_ratio":101.7
 }
 },
@@ -12463,7 +12461,7 @@ null
 "hands_on_pct":38.5,
 "median_income_2020":46800.0,
 "people_25_44":1830.0,
-"rent_1bed":1527.0,
+"rent_1bed":1563.0,
 "rent_grade":"excellent",
 "rent_source":"Nanaimo area",
 "rural":{
@@ -12749,11 +12747,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -12772,11 +12770,11 @@ null
 "home_value":600000.0,
 "median_age":52.8,
 "old_housing":44.5,
-"rent":1895.0,
+"rent":1985.0,
 "repairs":27.0,
 "rural_house":933000,
 "rural_land":338000,
-"vacancy":2.2,
+"vacancy":4.1,
 "women_ratio":108.1
 }
 },
@@ -12795,8 +12793,8 @@ null
 "hands_on_pct":31.7,
 "median_income_2020":40800.0,
 "people_25_44":880.0,
-"rent_1bed":1546.0,
-"rent_grade":"excellent",
+"rent_1bed":1480.0,
+"rent_grade":"very good",
 "rent_source":"Parksville area",
 "rural":{
 "areas":[
@@ -13094,11 +13092,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -13117,11 +13115,11 @@ null
 "home_value":750000.0,
 "median_age":67.5,
 "old_housing":27.3,
-"rent":1563.0,
+"rent":1634.0,
 "repairs":17.5,
 "rural_house":928000,
 "rural_land":401000,
-"vacancy":0.9,
+"vacancy":1.8,
 "women_ratio":109.2
 }
 },
@@ -13140,7 +13138,7 @@ null
 "hands_on_pct":30.1,
 "median_income_2020":44800.0,
 "people_25_44":1920.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria CMA",
 "rural":{
@@ -13300,11 +13298,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -13323,11 +13321,11 @@ null
 "home_value":800000.0,
 "median_age":62.0,
 "old_housing":43.7,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":20.4,
 "rural_house":941000,
 "rural_land":435000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":100.4
 }
 },
@@ -13346,7 +13344,7 @@ null
 "hands_on_pct":25.3,
 "median_income_2020":55200.0,
 "people_25_44":3150.0,
-"rent_1bed":1624.0,
+"rent_1bed":1643.0,
 "rent_grade":"excellent",
 "rent_source":"Victoria CMA",
 "rural":{
@@ -13493,11 +13491,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"British Columbia",
@@ -13516,11 +13514,11 @@ null
 "home_value":900000.0,
 "median_age":44.8,
 "old_housing":28.7,
-"rent":2121.0,
+"rent":2165.0,
 "repairs":22.6,
 "rural_house":919000,
 "rural_land":311000,
-"vacancy":3.3,
+"vacancy":3.1,
 "women_ratio":104.8
 }
 },
@@ -13539,7 +13537,7 @@ null
 "hands_on_pct":36.4,
 "median_income_2020":56400.0,
 "people_25_44":24400.0,
-"rent_1bed":1581.0,
+"rent_1bed":1575.0,
 "rent_grade":"excellent",
 "rent_source":"Calgary CMA",
 "rural":{
@@ -13725,11 +13723,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 3% ESTIMATED from 2021 census values (no StatCan figure for Kneehill County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -13748,11 +13746,11 @@ null
 "home_value":428000.0,
 "median_age":35.6,
 "old_housing":9.4,
-"rent":1908.0,
+"rent":1906.0,
 "repairs":18.9,
 "rural_house":886000,
 "rural_land":249000,
-"vacancy":4.9,
+"vacancy":6.3,
 "women_ratio":102.3
 }
 },
@@ -13771,7 +13769,7 @@ null
 "hands_on_pct":39.9,
 "median_income_2020":62800.0,
 "people_25_44":6560.0,
-"rent_1bed":1301.0,
+"rent_1bed":1299.0,
 "rent_grade":"excellent",
 "rent_source":"Edmonton CMA",
 "rural":{
@@ -14022,11 +14020,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 22% ESTIMATED from 2021 census values (no StatCan figure for Strathcona County outside Sherwood Park)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -14045,11 +14043,11 @@ null
 "home_value":452000.0,
 "median_age":35.2,
 "old_housing":11.9,
-"rent":1598.0,
+"rent":1638.0,
 "repairs":26.6,
 "rural_house":516000,
 "rural_land":106000,
-"vacancy":3.8,
+"vacancy":4.9,
 "women_ratio":100.9
 }
 },
@@ -14068,7 +14066,7 @@ null
 "hands_on_pct":56.5,
 "median_income_2020":47200.0,
 "people_25_44":4420.0,
-"rent_1bed":1176.0,
+"rent_1bed":1451.0,
 "rent_grade":"excellent",
 "rent_source":"Brooks",
 "rural":{
@@ -14197,11 +14195,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -14220,11 +14218,11 @@ null
 "home_value":290000.0,
 "median_age":36.0,
 "old_housing":47.6,
-"rent":1406.0,
+"rent":1547.0,
 "repairs":33.5,
 "rural_house":341000,
 "rural_land":22200,
-"vacancy":2.5,
+"vacancy":9.9,
 "women_ratio":88.4
 }
 },
@@ -14243,7 +14241,7 @@ null
 "hands_on_pct":29.3,
 "median_income_2020":52000.0,
 "people_25_44":405190.0,
-"rent_1bed":1581.0,
+"rent_1bed":1575.0,
 "rent_grade":"excellent",
 "rent_source":"Calgary",
 "rural":{
@@ -14400,11 +14398,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -14423,11 +14421,11 @@ null
 "home_value":500000.0,
 "median_age":38.0,
 "old_housing":35.2,
-"rent":1908.0,
+"rent":1906.0,
 "repairs":26.7,
 "rural_house":900000,
 "rural_land":247000,
-"vacancy":4.9,
+"vacancy":6.3,
 "women_ratio":101.1
 }
 },
@@ -14446,7 +14444,7 @@ null
 "hands_on_pct":40.4,
 "median_income_2020":45200.0,
 "people_25_44":4570.0,
-"rent_1bed":1228.0,
+"rent_1bed":1214.0,
 "rent_grade":"excellent",
 "rent_source":"Camrose",
 "rural":{
@@ -14660,11 +14658,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 33% ESTIMATED from 2021 census values (no StatCan figure for Strathcona County outside Sherwood Park)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -14683,11 +14681,11 @@ null
 "home_value":310000.0,
 "median_age":43.2,
 "old_housing":47.7,
-"rent":1346.0,
+"rent":1352.0,
 "repairs":30.1,
 "rural_house":455000,
 "rural_land":81800,
-"vacancy":1.6,
+"vacancy":4.6,
 "women_ratio":102.6
 }
 },
@@ -14706,7 +14704,7 @@ null
 "hands_on_pct":35.4,
 "median_income_2020":57200.0,
 "people_25_44":6120.0,
-"rent_1bed":1581.0,
+"rent_1bed":1575.0,
 "rent_grade":"excellent",
 "rent_source":"Calgary CMA",
 "rural":{
@@ -14845,11 +14843,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -14868,11 +14866,11 @@ null
 "home_value":556000.0,
 "median_age":37.6,
 "old_housing":3.4,
-"rent":1908.0,
+"rent":1906.0,
 "repairs":21.1,
 "rural_house":904000,
 "rural_land":232000,
-"vacancy":4.9,
+"vacancy":6.3,
 "women_ratio":104.2
 }
 },
@@ -14891,7 +14889,7 @@ null
 "hands_on_pct":35.4,
 "median_income_2020":60000.0,
 "people_25_44":5720.0,
-"rent_1bed":1092.0,
+"rent_1bed":1250.0,
 "rent_grade":"excellent",
 "rent_source":"Cold Lake",
 "rural":{
@@ -14968,11 +14966,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -14991,11 +14989,11 @@ null
 "home_value":302000.0,
 "median_age":32.4,
 "old_housing":30.8,
-"rent":1328.0,
+"rent":1469.0,
 "repairs":30.7,
 "rural_house":354000,
 "rural_land":88200,
-"vacancy":4.5,
+"vacancy":3.5,
 "women_ratio":89.2
 }
 },
@@ -15014,7 +15012,7 @@ null
 "hands_on_pct":33.4,
 "median_income_2020":51200.0,
 "people_25_44":325450.0,
-"rent_1bed":1301.0,
+"rent_1bed":1299.0,
 "rent_grade":"excellent",
 "rent_source":"Edmonton",
 "rural":{
@@ -15264,11 +15262,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 23% ESTIMATED from 2021 census values (no StatCan figure for Strathcona County outside Sherwood Park, Westlock County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -15287,11 +15285,11 @@ null
 "home_value":420000.0,
 "median_age":36.8,
 "old_housing":40.5,
-"rent":1598.0,
+"rent":1638.0,
 "repairs":28.5,
 "rural_house":502000,
 "rural_land":104000,
-"vacancy":3.8,
+"vacancy":4.9,
 "women_ratio":98.9
 }
 },
@@ -15310,7 +15308,7 @@ null
 "hands_on_pct":41.9,
 "median_income_2020":61200.0,
 "people_25_44":8810.0,
-"rent_1bed":1301.0,
+"rent_1bed":1299.0,
 "rent_grade":"excellent",
 "rent_source":"Edmonton CMA",
 "rural":{
@@ -15598,11 +15596,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 27% ESTIMATED from 2021 census values (no StatCan figure for Strathcona County outside Sherwood Park, Westlock County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -15621,11 +15619,11 @@ null
 "home_value":400000.0,
 "median_age":36.0,
 "old_housing":31.1,
-"rent":1598.0,
+"rent":1638.0,
 "repairs":22.8,
 "rural_house":512000,
 "rural_land":96900,
-"vacancy":3.8,
+"vacancy":4.9,
 "women_ratio":95.4
 }
 },
@@ -15644,7 +15642,7 @@ null
 "hands_on_pct":40.8,
 "median_income_2020":54000.0,
 "people_25_44":22325.0,
-"rent_1bed":1223.0,
+"rent_1bed":1246.0,
 "rent_grade":"excellent",
 "rent_source":"Grande Prairie",
 "rural":{
@@ -15796,11 +15794,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 3% ESTIMATED from 2021 census values (no StatCan figure for MD of Spirit River No. 133)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -15819,11 +15817,11 @@ null
 "home_value":348000.0,
 "median_age":34.0,
 "old_housing":26.9,
-"rent":1427.0,
+"rent":1499.0,
 "repairs":31.4,
 "rural_house":460000,
 "rural_land":99400,
-"vacancy":2.3,
+"vacancy":2.2,
 "women_ratio":93.6
 }
 },
@@ -15842,7 +15840,7 @@ null
 "hands_on_pct":41.3,
 "median_income_2020":48800.0,
 "people_25_44":3365.0,
-"rent_1bed":1157.0,
+"rent_1bed":1222.0,
 "rent_grade":"excellent",
 "rent_source":"Lacombe",
 "rural":{
@@ -16032,11 +16030,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -16055,11 +16053,11 @@ null
 "home_value":356000.0,
 "median_age":39.6,
 "old_housing":32.7,
-"rent":1451.0,
+"rent":1501.0,
 "repairs":28.1,
 "rural_house":433000,
 "rural_land":95800,
-"vacancy":1.6,
+"vacancy":1.4,
 "women_ratio":103.7
 }
 },
@@ -16078,7 +16076,7 @@ null
 "hands_on_pct":41.4,
 "median_income_2020":54000.0,
 "people_25_44":10515.0,
-"rent_1bed":1301.0,
+"rent_1bed":1299.0,
 "rent_grade":"excellent",
 "rent_source":"Edmonton CMA",
 "rural":{
@@ -16326,11 +16324,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 21% ESTIMATED from 2021 census values (no StatCan figure for Strathcona County outside Sherwood Park)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -16349,11 +16347,11 @@ null
 "home_value":376000.0,
 "median_age":36.8,
 "old_housing":26.6,
-"rent":1598.0,
+"rent":1638.0,
 "repairs":24.4,
 "rural_house":514000,
 "rural_land":107000,
-"vacancy":3.8,
+"vacancy":4.9,
 "women_ratio":101.0
 }
 },
@@ -16372,7 +16370,7 @@ null
 "hands_on_pct":37.7,
 "median_income_2020":45600.0,
 "people_25_44":27450.0,
-"rent_1bed":1370.0,
+"rent_1bed":1459.0,
 "rent_grade":"excellent",
 "rent_source":"Lethbridge",
 "rural":{
@@ -16534,11 +16532,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -16557,11 +16555,11 @@ null
 "home_value":340000.0,
 "median_age":38.0,
 "old_housing":44.8,
-"rent":1593.0,
+"rent":1645.0,
 "repairs":28.0,
 "rural_house":392000,
 "rural_land":48700,
-"vacancy":4.2,
+"vacancy":6.9,
 "women_ratio":99.0
 }
 },
@@ -16580,7 +16578,7 @@ null
 "hands_on_pct":37.2,
 "median_income_2020":52400.0,
 "people_25_44":5650.0,
-"rent_1bed":1130.0,
+"rent_1bed":1193.0,
 "rent_grade":"excellent",
 "rent_source":"Lloydminster",
 "rural":{
@@ -16692,11 +16690,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -16715,11 +16713,11 @@ null
 "home_value":348000.0,
 "median_age":37.6,
 "old_housing":33.3,
-"rent":1301.0,
+"rent":1403.0,
 "repairs":29.3,
 "rural_house":340000,
 "rural_land":26600,
-"vacancy":4.1,
+"vacancy":3.4,
 "women_ratio":99.8
 }
 },
@@ -16738,7 +16736,7 @@ null
 "hands_on_pct":40.2,
 "median_income_2020":44800.0,
 "people_25_44":15975.0,
-"rent_1bed":1120.0,
+"rent_1bed":1155.0,
 "rent_grade":"excellent",
 "rent_source":"Medicine Hat",
 "rural":{
@@ -16849,11 +16847,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -16872,11 +16870,11 @@ null
 "home_value":320000.0,
 "median_age":42.4,
 "old_housing":48.4,
-"rent":1217.0,
+"rent":1247.0,
 "repairs":30.5,
 "rural_house":403000,
 "rural_land":25100,
-"vacancy":3.2,
+"vacancy":4.0,
 "women_ratio":102.0
 }
 },
@@ -16895,7 +16893,7 @@ null
 "hands_on_pct":38.9,
 "median_income_2020":46000.0,
 "people_25_44":29395.0,
-"rent_1bed":1220.0,
+"rent_1bed":1253.0,
 "rent_grade":"excellent",
 "rent_source":"Red Deer",
 "rural":{
@@ -17091,11 +17089,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 3% ESTIMATED from 2021 census values (no StatCan figure for Kneehill County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -17114,11 +17112,11 @@ null
 "home_value":360000.0,
 "median_age":38.8,
 "old_housing":34.1,
-"rent":1418.0,
+"rent":1443.0,
 "repairs":28.3,
 "rural_house":457000,
 "rural_land":105000,
-"vacancy":3.2,
+"vacancy":2.7,
 "women_ratio":98.9
 }
 },
@@ -17137,7 +17135,7 @@ null
 "hands_on_pct":40.0,
 "median_income_2020":57600.0,
 "people_25_44":11615.0,
-"rent_1bed":1301.0,
+"rent_1bed":1299.0,
 "rent_grade":"excellent",
 "rent_source":"Edmonton CMA",
 "rural":{
@@ -17421,11 +17419,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 25% ESTIMATED from 2021 census values (no StatCan figure for Strathcona County outside Sherwood Park, Westlock County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -17444,11 +17442,11 @@ null
 "home_value":400000.0,
 "median_age":36.0,
 "old_housing":20.1,
-"rent":1598.0,
+"rent":1638.0,
 "repairs":26.0,
 "rural_house":499000,
 "rural_land":109000,
-"vacancy":3.8,
+"vacancy":4.9,
 "women_ratio":100.6
 }
 },
@@ -17467,7 +17465,7 @@ null
 "hands_on_pct":30.9,
 "median_income_2020":62800.0,
 "people_25_44":16140.0,
-"rent_1bed":1301.0,
+"rent_1bed":1299.0,
 "rent_grade":"excellent",
 "rent_source":"Edmonton CMA",
 "rural":{
@@ -17737,11 +17735,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 26% ESTIMATED from 2021 census values (no StatCan figure for Strathcona County outside Sherwood Park, Westlock County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -17760,11 +17758,11 @@ null
 "home_value":448000.0,
 "median_age":42.4,
 "old_housing":35.0,
-"rent":1598.0,
+"rent":1638.0,
 "repairs":29.1,
 "rural_house":498000,
 "rural_land":102000,
-"vacancy":3.8,
+"vacancy":4.9,
 "women_ratio":104.0
 }
 },
@@ -17783,7 +17781,7 @@ null
 "hands_on_pct":39.9,
 "median_income_2020":44000.0,
 "people_25_44":2945.0,
-"rent_1bed":984.0,
+"rent_1bed":1092.0,
 "rent_grade":"excellent",
 "rent_source":"Wetaskiwin",
 "rural":{
@@ -17963,11 +17961,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 16% ESTIMATED from 2021 census values (no StatCan figure for Strathcona County outside Sherwood Park)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -17986,11 +17984,11 @@ null
 "home_value":250000.0,
 "median_age":42.4,
 "old_housing":55.6,
-"rent":1294.0,
+"rent":1320.0,
 "repairs":35.2,
 "rural_house":486000,
 "rural_land":101000,
-"vacancy":5.7,
+"vacancy":2.8,
 "women_ratio":100.7
 }
 },
@@ -18012,7 +18010,7 @@ null
 "rent_1bed":1636,
 "rent_neighbour":[
 "Canmore area",
-2438.0
+2525.0
 ],
 "rural":{
 "areas":[
@@ -18134,8 +18132,9 @@ null
 "hands_on_pct":47.3,
 "median_income_2020":53600.0,
 "people_25_44":3970.0,
-"rent_grade":"very good",
-"rent_source":"Blackfalds",
+"rent_1bed":1222.0,
+"rent_grade":"excellent",
+"rent_source":"Lacombe area",
 "rural":{
 "areas":[
 [
@@ -18346,11 +18345,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 3% ESTIMATED from 2021 census values (no StatCan figure for Kneehill County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -18369,11 +18368,11 @@ null
 "home_value":348000.0,
 "median_age":31.8,
 "old_housing":10.2,
-"rent":1148.0,
+"rent":1501.0,
 "repairs":25.4,
 "rural_house":446000,
 "rural_land":100000,
-"vacancy":0.0,
+"vacancy":1.4,
 "women_ratio":101.8
 }
 },
@@ -18392,7 +18391,7 @@ null
 "hands_on_pct":25.8,
 "median_income_2020":46800.0,
 "people_25_44":5000.0,
-"rent_1bed":1858.0,
+"rent_1bed":1816.0,
 "rent_grade":"excellent",
 "rent_source":"Canmore",
 "rural":{
@@ -18486,11 +18485,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -18509,11 +18508,11 @@ null
 "home_value":1000000.0,
 "median_age":42.8,
 "old_housing":11.7,
-"rent":2438.0,
+"rent":2525.0,
 "repairs":26.1,
 "rural_house":1178000,
 "rural_land":316000,
-"vacancy":1.8,
+"vacancy":0.0,
 "women_ratio":107.9
 }
 },
@@ -18532,7 +18531,7 @@ null
 "hands_on_pct":33.1,
 "median_income_2020":58800.0,
 "people_25_44":9175.0,
-"rent_1bed":1581.0,
+"rent_1bed":1575.0,
 "rent_grade":"excellent",
 "rent_source":"Calgary CMA",
 "rural":{
@@ -18657,11 +18656,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -18680,11 +18679,11 @@ null
 "home_value":500000.0,
 "median_age":39.2,
 "old_housing":9.9,
-"rent":1908.0,
+"rent":1906.0,
 "repairs":17.7,
 "rural_house":939000,
 "rural_land":295000,
-"vacancy":4.9,
+"vacancy":6.3,
 "women_ratio":104.5
 }
 },
@@ -18703,7 +18702,7 @@ null
 "hands_on_pct":46.0,
 "median_income_2020":49600.0,
 "people_25_44":2315.0,
-"rent_1bed":1370.0,
+"rent_1bed":1459.0,
 "rent_grade":"excellent",
 "rent_source":"Lethbridge area",
 "rural":{
@@ -18880,11 +18879,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -18903,11 +18902,11 @@ null
 "home_value":336000.0,
 "median_age":37.2,
 "old_housing":40.4,
-"rent":1593.0,
+"rent":1645.0,
 "repairs":30.5,
 "rural_house":386000,
 "rural_land":47300,
-"vacancy":4.2,
+"vacancy":6.9,
 "women_ratio":98.8
 }
 },
@@ -19366,7 +19365,7 @@ null
 "hands_on_pct":42.2,
 "median_income_2020":46400.0,
 "people_25_44":3200.0,
-"rent_1bed":1106.0,
+"rent_1bed":1205.0,
 "rent_grade":"excellent",
 "rent_source":"High River",
 "rural":{
@@ -19511,11 +19510,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -19534,11 +19533,11 @@ null
 "home_value":376000.0,
 "median_age":44.8,
 "old_housing":24.0,
-"rent":1286.0,
+"rent":1329.0,
 "repairs":24.4,
 "rural_house":911000,
 "rural_land":247000,
-"vacancy":0.9,
+"vacancy":3.9,
 "women_ratio":101.3
 }
 },
@@ -19560,7 +19559,7 @@ null
 "rent_1bed":904,
 "rent_neighbour":[
 "Red Deer area",
-1418.0
+1443.0
 ],
 "rural":{
 "areas":[
@@ -19790,7 +19789,7 @@ null
 "hands_on_pct":41.1,
 "median_income_2020":58000.0,
 "people_25_44":3155.0,
-"rent_1bed":1301.0,
+"rent_1bed":1299.0,
 "rent_grade":"excellent",
 "rent_source":"Edmonton CMA",
 "rural":{
@@ -20063,11 +20062,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 29% ESTIMATED from 2021 census values (no StatCan figure for Westlock County, Strathcona County outside Sherwood Park, Athabasca County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -20086,11 +20085,11 @@ null
 "home_value":348000.0,
 "median_age":36.4,
 "old_housing":35.1,
-"rent":1598.0,
+"rent":1638.0,
 "repairs":32.7,
 "rural_house":496000,
 "rural_land":101000,
-"vacancy":3.8,
+"vacancy":4.9,
 "women_ratio":102.4
 }
 },
@@ -20109,6 +20108,7 @@ null
 "hands_on_pct":33.4,
 "median_income_2020":55200.0,
 "people_25_44":7320.0,
+"rent_1bed":1385.0,
 "rent_grade":"excellent",
 "rent_source":"Okotoks",
 "rural":{
@@ -20253,11 +20253,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -20280,7 +20280,7 @@ null
 "repairs":22.8,
 "rural_house":914000,
 "rural_land":247000,
-"vacancy":3.1,
+"vacancy":6.3,
 "women_ratio":105.5
 }
 },
@@ -20505,7 +20505,7 @@ null
 "hands_on_pct":42.7,
 "median_income_2020":54000.0,
 "people_25_44":4595.0,
-"rent_1bed":1301.0,
+"rent_1bed":1299.0,
 "rent_grade":"excellent",
 "rent_source":"Edmonton CMA",
 "rural":{
@@ -20735,11 +20735,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 23% ESTIMATED from 2021 census values (no StatCan figure for Strathcona County outside Sherwood Park, Westlock County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -20758,11 +20758,11 @@ null
 "home_value":384000.0,
 "median_age":40.8,
 "old_housing":22.1,
-"rent":1598.0,
+"rent":1638.0,
 "repairs":28.6,
 "rural_house":501000,
 "rural_land":110000,
-"vacancy":3.8,
+"vacancy":4.9,
 "women_ratio":102.8
 }
 },
@@ -20781,7 +20781,7 @@ null
 "hands_on_pct":38.0,
 "median_income_2020":50800.0,
 "people_25_44":3665.0,
-"rent_1bed":1283.0,
+"rent_1bed":1324.0,
 "rent_grade":"excellent",
 "rent_source":"Strathmore",
 "rural":{
@@ -20932,11 +20932,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 3% ESTIMATED from 2021 census values (no StatCan figure for Kneehill County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -20955,11 +20955,11 @@ null
 "home_value":360000.0,
 "median_age":40.0,
 "old_housing":17.6,
-"rent":1520.0,
+"rent":1486.0,
 "repairs":26.4,
 "rural_house":900000,
 "rural_land":213000,
-"vacancy":1.6,
+"vacancy":4.6,
 "women_ratio":102.9
 }
 },
@@ -20978,7 +20978,7 @@ null
 "hands_on_pct":44.0,
 "median_income_2020":49600.0,
 "people_25_44":4940.0,
-"rent_1bed":1355.0,
+"rent_1bed":1334.0,
 "rent_grade":"excellent",
 "rent_source":"Sylvan Lake",
 "rural":{
@@ -21154,11 +21154,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 2% ESTIMATED from 2021 census values (no StatCan figure for Kneehill County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -21177,11 +21177,11 @@ null
 "home_value":376000.0,
 "median_age":36.0,
 "old_housing":14.7,
-"rent":1467.0,
+"rent":1492.0,
 "repairs":25.1,
 "rural_house":453000,
 "rural_land":111000,
-"vacancy":2.8,
+"vacancy":6.1,
 "women_ratio":99.0
 }
 },
@@ -21596,7 +21596,7 @@ null
 "hands_on_pct":35.6,
 "median_income_2020":62400.0,
 "people_25_44":23800.0,
-"rent_1bed":1301.0,
+"rent_1bed":1299.0,
 "rent_grade":"excellent",
 "rent_source":"Edmonton CMA",
 "rural":{
@@ -21869,11 +21869,11 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 24% ESTIMATED from 2021 census values (no StatCan figure for Strathcona County outside Sherwood Park, Westlock County)",
 "rural_land":"StatCan CHSP 2024 assessments, rural areas within 1 h",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -21892,11 +21892,11 @@ null
 "home_value":496000.0,
 "median_age":42.4,
 "old_housing":32.7,
-"rent":1598.0,
+"rent":1638.0,
 "repairs":29.0,
 "rural_house":509000,
 "rural_land":99500,
-"vacancy":3.8,
+"vacancy":4.9,
 "women_ratio":99.6
 }
 },
@@ -21915,7 +21915,7 @@ null
 "hands_on_pct":46.6,
 "median_income_2020":94000.0,
 "people_25_44":27035.0,
-"rent_1bed":1199.0,
+"rent_1bed":1192.0,
 "rent_grade":"excellent",
 "rent_source":"Wood Buffalo area",
 "rural":{
@@ -21988,10 +21988,10 @@ null
 "home_value":"Census 2021 (owner estimates)",
 "median_age":"Census 2021",
 "old_housing":"Census 2021",
-"rent":"CMHC October 2025",
+"rent":"CMHC October 2026",
 "repairs":"Census 2021",
 "rural_house":"StatCan CHSP 2024 assessments, rural areas within 1 h; 100% ESTIMATED from 2021 census values (no StatCan figure for Wood Buffalo outside Fort McMurray)",
-"vacancy":"CMHC October 2025",
+"vacancy":"CMHC October 2026",
 "women_ratio":"Census 2021"
 },
 "province":"Alberta",
@@ -22010,10 +22010,10 @@ null
 "home_value":548000.0,
 "median_age":34.4,
 "old_housing":20.8,
-"rent":1457.0,
+"rent":1456.0,
 "repairs":29.1,
 "rural_house":480000,
-"vacancy":13.2,
+"vacancy":8.6,
 "women_ratio":92.1
 }
 }
@@ -22025,7 +22025,7 @@ null
 },
 "bc_rent_estimate":{
 "label":"BC towns with no rent survey: 2021 census median renter shelter cost (BC Stats) x CMHC/census ratio",
-"reference_period":"census May 2021; ratio from the latest CMHC survey (x1.29)"
+"reference_period":"census May 2021; ratio from the latest CMHC survey (x1.31)"
 },
 "business_counts":{
 "label":"Statistics Canada, Canadian Business Counts with employees, by municipality",
@@ -22041,7 +22041,7 @@ null
 },
 "cmhc":{
 "label":"CMHC Rental Market Survey (average rent, reliability grade, vacancy)",
-"reference_period":"October 2025"
+"reference_period":"October 2026"
 },
 "landcover":{
 "label":"Natural Resources Canada, 2020 Land Cover of Canada",
